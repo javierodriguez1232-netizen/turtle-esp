@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "showcase.turtleesp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LivingEntityAccessor", "MinecraftMixin", "EntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

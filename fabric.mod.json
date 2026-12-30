@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "turtleesp",
+  "version": "1.0.0",
+  "name": "Turtle Master ESP",
+  "description": "Purple outline, visible through walls, on players showing Slowness and Resistance particles.",
+  "environment": "client",
+  "mixins": ["turtleesp.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11" }
+}
